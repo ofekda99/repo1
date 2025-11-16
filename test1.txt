@@ -2,6 +2,6 @@ class Test1
 {
 	public static void Main()
 	{
-		System.Console.WriteLine("Hello");
+		System.Console.WriteLine("Hello test 1");
 	}
 }
